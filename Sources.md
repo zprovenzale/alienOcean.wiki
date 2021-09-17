@@ -1,0 +1,3 @@
+* [How Python dictionaries work](https://medium.com/@faith.chikwekwe/how-dictionaries-work-in-python-162c6386c2cf)
+* [Python dictionary vs Java hashmap](https://stackoverflow.com/questions/1540673/java-equivalent-to-python-dictionaries)
+* [Java HashMap documentation](https://docs.oracle.com/javase/8/docs/api/java/util/HashMap.html)
