@@ -6,7 +6,9 @@ that are unpassable, unless player has a fish of the same color (excretes an enz
 # Plants 
 that can be harvested and added to inventory
 # Inventory
-How I do this really depends on how I want crafting to look
+## Will be used by:
+* crafting
+* seeds
 # Crafting
 ## How tf do I want crafting menu to look brainstorm:
 * Put some number of objects into the table, it pops something out - like minecraft
@@ -14,6 +16,13 @@ How I do this really depends on how I want crafting to look
   * Or don't
   * Or can see all possible recipes
 * See a list of craftable objects, pick one, it eats the ingredients and pops out the product - like animal crossing
+## What do I want the player to be able to craft?? Brainstorm
+* Ladder rungs
+* Seeds
+* Fertilizer (Helps with growth speed?)
+* Clothes
+  * For appearance
+  * For abilities
 ## Problems I'll have to deal with some day:
 * if crafting makes inventory over full
 # ladder rungs 
