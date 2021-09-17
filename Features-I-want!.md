@@ -31,3 +31,13 @@ get enough and you can climb to the next platform (Main goal)
 Lets users skip to having certain fish, items in their inventory, etc. so I can show off stuff without making people play through until they get to that part of the game
 # Tutorial
 # Seeds
+# Abilities
+Player can go up levels and choose abilities to increase, or wear clothes that increases abilities
+## Types of abilities:
+* speed
+* make more rungs with same number of materials
+* get more materials when harvesting
+* more plants grow
+* more fish swimming
+* Different types of plants more common
+* Harvest more from different types of plants
