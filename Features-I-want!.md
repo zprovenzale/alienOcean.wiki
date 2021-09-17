@@ -7,6 +7,14 @@ that are unpassable, unless player has a fish of the same color (excretes an enz
 that can be harvested and added to inventory
 # Inventory
 # Crafting
+## How tf do I want crafting menu to look brainstorm:
+* Put some number of objects into the table, it pops something out
+** From then on remember the recipe
+** Or don't
+** Or can see all possible recipes
+* See a list of craftable objects, pick one, it eats the ingredients and pops out the product
+## Problems I'll have to deal with some day:
+* if crafting makes inventory over full
 # ladder rungs 
 get enough and you can climb to the next platform (Main goal)
 # Cheat settings
