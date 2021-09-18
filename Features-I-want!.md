@@ -66,6 +66,7 @@ Player can go up levels and choose abilities to increase, or wear clothes that i
 * building maker
 * fertilizer maker
 * pro fertilizer maker
+* transporter
 # Mini map
 # Trash
 * plants can't grown nearby
