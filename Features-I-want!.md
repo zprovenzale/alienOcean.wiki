@@ -46,8 +46,26 @@ Player can go up levels and choose abilities to increase, or wear clothes that i
 * Inspect a thing, jot notes abt it in journal
 * Everything gets a journal entry, not everything is otherwise interactable
 * "inspect" option when seeing a new thing adds to journal
-# npcs w/ dialogue (or monologue)
+# npcs
+## w/ dialogue
+## with trades!
+### dif trades brainstorm:
+* seed maker (turn plant into seeds)
+* ring maker (turn plant into rings, some rings have abilities)
+* inventory expander
+* chest maker
+* speed upper?
+* fish food maker
+* fish capturer?
+* map maker
+* people tracker
+* plant tracker
+* fish tracker
 # Mini map
 # Trash
 * plants can't grown nearby
 * destroy somehow?
+# time
+* day and night
+* shops have hours
+* plants grow
