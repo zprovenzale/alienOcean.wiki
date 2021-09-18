@@ -43,4 +43,10 @@ Player can go up levels and choose abilities to increase, or wear clothes that i
 * Harvest more from different types of plants
 # Journal
 * Inspect a thing, jot notes abt it in journal
+* Everything gets a journal entry, not everything is otherwise interactable
+* "inspect" option when seeing a new thing adds to journal
 # npcs w/ dialogue (or monologue)
+# Mini map
+# Trash
+* plants can't grown nearby
+* destroy somehow?
