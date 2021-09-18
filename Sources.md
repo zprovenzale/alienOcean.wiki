@@ -2,3 +2,4 @@
 * [Python dictionary vs Java hashmap](https://stackoverflow.com/questions/1540673/java-equivalent-to-python-dictionaries)
 * [Java HashMap documentation](https://docs.oracle.com/javase/8/docs/api/java/util/HashMap.html)
 * [javascript how to menu tabs](https://www.w3schools.com/howto/howto_js_tabs.asp)
+* Video Game and the Mind: Essays on Cognition, Affect and Emotion; edited by Bernard Perron and Felix Schroter
