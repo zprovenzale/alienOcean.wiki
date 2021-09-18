@@ -41,6 +41,7 @@ Player can go up levels and choose abilities to increase, or wear clothes that i
 * more fish swimming
 * Different types of plants more common
 * Harvest more from different types of plants
+* how many charms can be held
 # Journal
 * Inspect a thing, jot notes abt it in journal
 * Everything gets a journal entry, not everything is otherwise interactable
