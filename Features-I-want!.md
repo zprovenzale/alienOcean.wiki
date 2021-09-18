@@ -62,6 +62,8 @@ Player can go up levels and choose abilities to increase, or wear clothes that i
 * plant tracker
 * fish tracker
 * bridge maker
+* trash destroyer
+* building maker
 # Mini map
 # Trash
 * plants can't grown nearby
