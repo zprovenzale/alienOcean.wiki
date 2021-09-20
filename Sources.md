@@ -3,3 +3,5 @@
 * [Java HashMap documentation](https://docs.oracle.com/javase/8/docs/api/java/util/HashMap.html)
 * [javascript how to menu tabs](https://www.w3schools.com/howto/howto_js_tabs.asp)
 * Video Game and the Mind: Essays on Cognition, Affect and Emotion; edited by Bernard Perron and Felix Schroter
+* [python vs java](https://www.cuelogic.com/blog/python-vs-java)
+* [spring tutorial](https://milanwittpohl.com/projects/tutorials/Full-Stack-Web-App/the-backend-with-java-and-spring)
