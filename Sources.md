@@ -5,3 +5,4 @@
 * Video Game and the Mind: Essays on Cognition, Affect and Emotion; edited by Bernard Perron and Felix Schroter
 * [python vs java](https://www.cuelogic.com/blog/python-vs-java)
 * [spring tutorial](https://milanwittpohl.com/projects/tutorials/Full-Stack-Web-App/the-backend-with-java-and-spring)
+* [wtf is a server and client and how do they talk](https://www.codecademy.com/articles/back-end-architecture)
