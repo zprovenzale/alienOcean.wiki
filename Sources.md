@@ -6,3 +6,4 @@
 * [python vs java](https://www.cuelogic.com/blog/python-vs-java)
 * [spring tutorial](https://milanwittpohl.com/projects/tutorials/Full-Stack-Web-App/the-backend-with-java-and-spring)
 * [wtf is a server and client and how do they talk](https://www.codecademy.com/articles/back-end-architecture)
+* [spring simple java server tutorial](https://spring.io/guides/gs/spring-boot/#scratch)
